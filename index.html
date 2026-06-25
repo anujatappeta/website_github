@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Cafe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="welcome()">
+
+<header>
+    <h1>☕ Moon Cafe</h1>
+
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">Menu</a> |
+        <a href="#">Special</a> |
+        <a href="#">Contact</a>
+    </nav>
+    <hr>
+</header>
+
+<main>
+
+<section>
+    <h2>Welcome</h2>
+    <p>Fresh coffee. Premium taste. Amazing experience.</p>
+
+    <figure>
+        <img src="coffee.jpg" width="300">
+        <figcaption>Best Coffee in Town</figcaption>
+    </figure>
+</section>
+
+<section>
+    <h2>Our Menu</h2>
+
+    <article>
+        <h3>Espresso</h3>
+        <p>Strong Italian coffee.</p>
+    </article>
+
+    <article>
+        <h3>Cappuccino</h3>
+        <p>Rich milk and coffee blend.</p>
+    </article>
+</section>
+
+<section>
+    <h2>Opening Hours</h2>
+
+    <table border="1">
+        <tr>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>Monday-Friday</td>
+            <td>9AM - 10PM</td>
+        </tr>
+
+        <tr>
+            <td>Saturday</td>
+            <td>10AM - 11PM</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Reserve Table</h2>
+
+    <!-- JS validation added here -->
+    <form onsubmit="return validateForm()">
+
+        <label>Name</label>
+        <input id="name" type="text">
+
+        <br><br>
+
+        <label>Email</label>
+        <input id="email" type="email">
+
+        <br><br>
+
+        <label>Guests</label>
+        <input id="guests" type="number">
+
+        <br><br>
+
+        <button type="submit">Book Now</button>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <hr>
+    <p>Moon Cafe 2026</p>
+</footer>
+
+<!-- JS file linked here -->
+<script src="script.js"></script>
+
+</body>
+</html>
